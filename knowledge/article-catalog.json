@@ -1,0 +1,1437 @@
+{
+  "name": "LINKDGER public documentation catalog",
+  "source_sitemap": "https://linkdger.com/docs/sitemap.xml",
+  "generated_from": "Sitemap URLs pasted by repository owner into the project conversation",
+  "total_urls": 141,
+  "important": "This is a URL catalog, not the article content. Titles derived from URL slugs are provisional. Do not use them as verified article titles or infer feature behavior from them.",
+  "sections": {
+    "Features overview": 1,
+    "Getting started": 10,
+    "Ledgers and people": 23,
+    "Shop and products": 20,
+    "Bills and POS": 7,
+    "Expenses": 2,
+    "Orders": 10,
+    "Team": 6,
+    "Reports and insights": 2,
+    "Website and themes": 2,
+    "Buyer experience": 10,
+    "Chat and notifications": 9,
+    "LINKDGER AI": 7,
+    "Account, settings and devices": 14,
+    "Plans and limits": 1,
+    "Custom themes": 17
+  },
+  "entries": [
+    {
+      "id": "features",
+      "section": "Features overview",
+      "section_id": "overview",
+      "title_from_slug": "Features",
+      "url": "https://linkdger.com/docs/features",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-install-first-open",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Install First Open",
+      "url": "https://linkdger.com/docs/getting/started-install-first-open",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-sign-in-create-account-2",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Sign In Create Account",
+      "url": "https://linkdger.com/docs/getting/started-sign-in-create-account-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-sign-in-create-account",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Sign In Create Account",
+      "url": "https://linkdger.com/docs/getting/started-sign-in-create-account",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-account-setup-after-sign-up-2",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Account Setup After Sign Up",
+      "url": "https://linkdger.com/docs/getting/started-account-setup-after-sign-up-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-account-setup-after-sign-up",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Account Setup After Sign Up",
+      "url": "https://linkdger.com/docs/getting/started-account-setup-after-sign-up",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-main-navigation-2",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Main Navigation",
+      "url": "https://linkdger.com/docs/getting/started-main-navigation-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-main-navigation",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Main Navigation",
+      "url": "https://linkdger.com/docs/getting/started-main-navigation",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-accounts-work-spaces-2",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Accounts Work Spaces",
+      "url": "https://linkdger.com/docs/getting/started-accounts-work-spaces-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-accounts-work-spaces",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Accounts Work Spaces",
+      "url": "https://linkdger.com/docs/getting/started-accounts-work-spaces",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "started-online-offline-sync",
+      "section": "Getting started",
+      "section_id": "getting-started",
+      "title_from_slug": "Started Online Offline Sync",
+      "url": "https://linkdger.com/docs/getting/started-online-offline-sync",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ledger-tab-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Ledger Tab",
+      "url": "https://linkdger.com/docs/ledgers/ledger-tab-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ledger-tab",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Ledger Tab",
+      "url": "https://linkdger.com/docs/ledgers/ledger-tab",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "new-ledger",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "New Ledger",
+      "url": "https://linkdger.com/docs/ledgers/new-ledger",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "opening-ledger",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Opening Ledger",
+      "url": "https://linkdger.com/docs/ledgers/opening-ledger",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "add-an-entry",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Add An Entry",
+      "url": "https://linkdger.com/docs/ledgers/add-an-entry",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "entries-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Entries",
+      "url": "https://linkdger.com/docs/ledgers/entries-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "entries-3",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Entries",
+      "url": "https://linkdger.com/docs/ledgers/entries-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "entries",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Entries",
+      "url": "https://linkdger.com/docs/ledgers/entries",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "payment-requests",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Payment Requests",
+      "url": "https://linkdger.com/docs/ledgers/payment-requests",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "requests-connections-people-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Requests Connections People",
+      "url": "https://linkdger.com/docs/ledgers/requests-connections-people-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "requests-connections-people-3",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Requests Connections People",
+      "url": "https://linkdger.com/docs/ledgers/requests-connections-people-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "requests-connections-people",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Requests Connections People",
+      "url": "https://linkdger.com/docs/ledgers/requests-connections-people",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "managing-ledger-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Managing Ledger",
+      "url": "https://linkdger.com/docs/ledgers/managing-ledger-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "managing-ledger-3",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Managing Ledger",
+      "url": "https://linkdger.com/docs/ledgers/managing-ledger-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "managing-ledger",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Managing Ledger",
+      "url": "https://linkdger.com/docs/ledgers/managing-ledger",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "reminders-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Reminders",
+      "url": "https://linkdger.com/docs/ledgers/reminders-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "reminders",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Reminders",
+      "url": "https://linkdger.com/docs/ledgers/reminders",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "sms-whatsapp",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "SMS WhatsApp",
+      "url": "https://linkdger.com/docs/ledgers/sms-whatsapp",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "private-share-links-access",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Private Share Links Access",
+      "url": "https://linkdger.com/docs/ledgers/private-share-links-access",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "group-connections-fund-accounts-2",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Group Connections Fund Accounts",
+      "url": "https://linkdger.com/docs/ledgers/group-connections-fund-accounts-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "group-connections-fund-accounts-3",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Group Connections Fund Accounts",
+      "url": "https://linkdger.com/docs/ledgers/group-connections-fund-accounts-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "group-connections-fund-accounts",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Group Connections Fund Accounts",
+      "url": "https://linkdger.com/docs/ledgers/group-connections-fund-accounts",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "sharing-into-linkdger",
+      "section": "Ledgers and people",
+      "section_id": "ledgers",
+      "title_from_slug": "Sharing Into LINKDGER",
+      "url": "https://linkdger.com/docs/ledgers/sharing-into-linkdger",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "opening-shop",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Opening Shop",
+      "url": "https://linkdger.com/docs/shop/opening-shop",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "my-shop-page-2",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "My Shop Page",
+      "url": "https://linkdger.com/docs/shop/my-shop-page-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "my-shop-page",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "My Shop Page",
+      "url": "https://linkdger.com/docs/shop/my-shop-page",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "shop-settings-look",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Shop Settings Look",
+      "url": "https://linkdger.com/docs/shop/shop-settings-look",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "add-product-2",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Add Product",
+      "url": "https://linkdger.com/docs/shop/add-product-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "add-product-3",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Add Product",
+      "url": "https://linkdger.com/docs/shop/add-product-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "add-product-4",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Add Product",
+      "url": "https://linkdger.com/docs/shop/add-product-4",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "add-product",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Add Product",
+      "url": "https://linkdger.com/docs/shop/add-product",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "change-copy-remove-product-2",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Change Copy Remove Product",
+      "url": "https://linkdger.com/docs/shop/change-copy-remove-product-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "change-copy-remove-product-3",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Change Copy Remove Product",
+      "url": "https://linkdger.com/docs/shop/change-copy-remove-product-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "change-copy-remove-product-4",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Change Copy Remove Product",
+      "url": "https://linkdger.com/docs/shop/change-copy-remove-product-4",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "change-copy-remove-product",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Change Copy Remove Product",
+      "url": "https://linkdger.com/docs/shop/change-copy-remove-product",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "barcodes-scanning-2",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Barcodes Scanning",
+      "url": "https://linkdger.com/docs/shop/barcodes-scanning-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "barcodes-scanning",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Barcodes Scanning",
+      "url": "https://linkdger.com/docs/shop/barcodes-scanning",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "stock",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Stock",
+      "url": "https://linkdger.com/docs/shop/stock",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "quick-products",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Quick Products",
+      "url": "https://linkdger.com/docs/shop/quick-products",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "import-products",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Import Products",
+      "url": "https://linkdger.com/docs/shop/import-products",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "reviews-ranking",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Reviews Ranking",
+      "url": "https://linkdger.com/docs/shop/reviews-ranking",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "store-page-shop-basics-2",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Store Page Shop Basics",
+      "url": "https://linkdger.com/docs/shop/store-page-shop-basics-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "store-page-shop-basics",
+      "section": "Shop and products",
+      "section_id": "shop",
+      "title_from_slug": "Store Page Shop Basics",
+      "url": "https://linkdger.com/docs/shop/store-page-shop-basics",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "bill-lists",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "Bill Lists",
+      "url": "https://linkdger.com/docs/bills/bill-lists",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "make-a-bill",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "Make A Bill",
+      "url": "https://linkdger.com/docs/bills/make-a-bill",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "one-bill-view-share-print-2",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "One Bill View Share Print",
+      "url": "https://linkdger.com/docs/bills/one-bill-view-share-print-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "one-bill-view-share-print-3",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "One Bill View Share Print",
+      "url": "https://linkdger.com/docs/bills/one-bill-view-share-print-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "one-bill-view-share-print-4",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "One Bill View Share Print",
+      "url": "https://linkdger.com/docs/bills/one-bill-view-share-print-4",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "one-bill-view-share-print",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "One Bill View Share Print",
+      "url": "https://linkdger.com/docs/bills/one-bill-view-share-print",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "keyboard-computer-extras-selling",
+      "section": "Bills and POS",
+      "section_id": "bills",
+      "title_from_slug": "Keyboard Computer Extras Selling",
+      "url": "https://linkdger.com/docs/bills/keyboard-computer-extras-selling",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "expenses-2",
+      "section": "Expenses",
+      "section_id": "expenses",
+      "title_from_slug": "Expenses",
+      "url": "https://linkdger.com/docs/expenses/expenses-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "expenses",
+      "section": "Expenses",
+      "section_id": "expenses",
+      "title_from_slug": "Expenses",
+      "url": "https://linkdger.com/docs/expenses/expenses",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "orders-tab-2",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Orders Tab",
+      "url": "https://linkdger.com/docs/orders/orders-tab-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "orders-tab",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Orders Tab",
+      "url": "https://linkdger.com/docs/orders/orders-tab",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "one-order-order-page",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "One Order Order Page",
+      "url": "https://linkdger.com/docs/orders/one-order-order-page",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "answering-new-order-2",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Answering New Order",
+      "url": "https://linkdger.com/docs/orders/answering-new-order-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "answering-new-order-3",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Answering New Order",
+      "url": "https://linkdger.com/docs/orders/answering-new-order-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "answering-new-order",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Answering New Order",
+      "url": "https://linkdger.com/docs/orders/answering-new-order",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "buyer-follow-up",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Buyer Follow Up",
+      "url": "https://linkdger.com/docs/orders/buyer-follow-up",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "order-books",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Order Books",
+      "url": "https://linkdger.com/docs/orders/order-books",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "new-order-written-shop",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "New Order Written Shop",
+      "url": "https://linkdger.com/docs/orders/new-order-written-shop",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "cash-products-deliver-reports",
+      "section": "Orders",
+      "section_id": "orders",
+      "title_from_slug": "Cash Products Deliver Reports",
+      "url": "https://linkdger.com/docs/orders/cash-products-deliver-reports",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "employees-2",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Employees",
+      "url": "https://linkdger.com/docs/team/employees-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "employees",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Employees",
+      "url": "https://linkdger.com/docs/team/employees",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "employee-work-space",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Employee Work Space",
+      "url": "https://linkdger.com/docs/team/employee-work-space",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "manager-role-permissions",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Manager Role Permissions",
+      "url": "https://linkdger.com/docs/team/manager-role-permissions",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "attendance",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Attendance",
+      "url": "https://linkdger.com/docs/team/attendance",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "partner-view",
+      "section": "Team",
+      "section_id": "team",
+      "title_from_slug": "Partner View",
+      "url": "https://linkdger.com/docs/team/partner-view",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "dashboard-analytics-reports-2",
+      "section": "Reports and insights",
+      "section_id": "reports",
+      "title_from_slug": "Dashboard Analytics Reports",
+      "url": "https://linkdger.com/docs/reports/dashboard-analytics-reports-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "dashboard-analytics-reports",
+      "section": "Reports and insights",
+      "section_id": "reports",
+      "title_from_slug": "Dashboard Analytics Reports",
+      "url": "https://linkdger.com/docs/reports/dashboard-analytics-reports",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "website-theme-2",
+      "section": "Website and themes",
+      "section_id": "website",
+      "title_from_slug": "Website Theme",
+      "url": "https://linkdger.com/docs/website/website-theme-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "website-theme",
+      "section": "Website and themes",
+      "section_id": "website",
+      "title_from_slug": "Website Theme",
+      "url": "https://linkdger.com/docs/website/website-theme",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "front-page-site-frame",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Front Page Site Frame",
+      "url": "https://linkdger.com/docs/buyers/front-page-site-frame",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "explore-search-categories",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Explore Search Categories",
+      "url": "https://linkdger.com/docs/buyers/explore-search-categories",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "product-page-shop-pages-2",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Product Page Shop Pages",
+      "url": "https://linkdger.com/docs/buyers/product-page-shop-pages-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "product-page-shop-pages",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Product Page Shop Pages",
+      "url": "https://linkdger.com/docs/buyers/product-page-shop-pages",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "map",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Map",
+      "url": "https://linkdger.com/docs/buyers/map",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "cart-and-checkout-2",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Cart And Checkout",
+      "url": "https://linkdger.com/docs/buyers/cart-and-checkout-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "cart-and-checkout",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Cart And Checkout",
+      "url": "https://linkdger.com/docs/buyers/cart-and-checkout",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "account-sign-in-saved-friends",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Account Sign In Saved Friends",
+      "url": "https://linkdger.com/docs/buyers/account-sign-in-saved-friends",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "help-info-pages-2",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Help Info Pages",
+      "url": "https://linkdger.com/docs/buyers/help-info-pages-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "help-info-pages",
+      "section": "Buyer experience",
+      "section_id": "buyers",
+      "title_from_slug": "Help Info Pages",
+      "url": "https://linkdger.com/docs/buyers/help-info-pages",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "chat-list",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Chat List",
+      "url": "https://linkdger.com/docs/chat/chat-list",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "messages-2",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Messages",
+      "url": "https://linkdger.com/docs/chat/messages-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "messages-3",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Messages",
+      "url": "https://linkdger.com/docs/chat/messages-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "messages",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Messages",
+      "url": "https://linkdger.com/docs/chat/messages",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "groups",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Groups",
+      "url": "https://linkdger.com/docs/chat/groups",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "safety-settings-chat",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Safety Settings Chat",
+      "url": "https://linkdger.com/docs/chat/safety-settings-chat",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "support-website-chat",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Support Website Chat",
+      "url": "https://linkdger.com/docs/chat/support-website-chat",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "notifications-2",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Notifications",
+      "url": "https://linkdger.com/docs/chat/notifications-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "notifications",
+      "section": "Chat and notifications",
+      "section_id": "chat",
+      "title_from_slug": "Notifications",
+      "url": "https://linkdger.com/docs/chat/notifications",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "getting-started",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "Getting Started",
+      "url": "https://linkdger.com/docs/ai/getting-started",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "talking-ai",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "Talking AI",
+      "url": "https://linkdger.com/docs/ai/talking-ai",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai-tasks-cards-2",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "AI Tasks Cards",
+      "url": "https://linkdger.com/docs/ai/ai-tasks-cards-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai-tasks-cards",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "AI Tasks Cards",
+      "url": "https://linkdger.com/docs/ai/ai-tasks-cards",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai-boxes-files",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "AI Boxes Files",
+      "url": "https://linkdger.com/docs/ai/ai-boxes-files",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai-device-access",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "AI Device Access",
+      "url": "https://linkdger.com/docs/ai/ai-device-access",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai-settings-privacy-limits",
+      "section": "LINKDGER AI",
+      "section_id": "ai",
+      "title_from_slug": "AI Settings Privacy Limits",
+      "url": "https://linkdger.com/docs/ai/ai-settings-privacy-limits",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "settings-2",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Settings",
+      "url": "https://linkdger.com/docs/account/settings-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "settings-3",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Settings",
+      "url": "https://linkdger.com/docs/account/settings-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "settings-4",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Settings",
+      "url": "https://linkdger.com/docs/account/settings-4",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "settings-5",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Settings",
+      "url": "https://linkdger.com/docs/account/settings-5",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "settings",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Settings",
+      "url": "https://linkdger.com/docs/account/settings",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "profile",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Profile",
+      "url": "https://linkdger.com/docs/account/profile",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "account-removal",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Account Removal",
+      "url": "https://linkdger.com/docs/account/account-removal",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "web-pc-extras-2",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Web PC Extras",
+      "url": "https://linkdger.com/docs/account/web-pc-extras-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "web-pc-extras-3",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Web PC Extras",
+      "url": "https://linkdger.com/docs/account/web-pc-extras-3",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "web-pc-extras-4",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Web PC Extras",
+      "url": "https://linkdger.com/docs/account/web-pc-extras-4",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "web-pc-extras-5",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Web PC Extras",
+      "url": "https://linkdger.com/docs/account/web-pc-extras-5",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "web-pc-extras",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "Web PC Extras",
+      "url": "https://linkdger.com/docs/account/web-pc-extras",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "pc-app-only-2",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "PC App Only",
+      "url": "https://linkdger.com/docs/account/pc-app-only-2",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "pc-app-only",
+      "section": "Account, settings and devices",
+      "section_id": "account",
+      "title_from_slug": "PC App Only",
+      "url": "https://linkdger.com/docs/account/pc-app-only",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "plans-limits",
+      "section": "Plans and limits",
+      "section_id": "plans",
+      "title_from_slug": "Plans Limits",
+      "url": "https://linkdger.com/docs/plans/plans-limits",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "custom-themes",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Custom Themes",
+      "url": "https://linkdger.com/docs/custom-themes",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "start",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Start",
+      "url": "https://linkdger.com/docs/custom-themes/start",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "how",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "How",
+      "url": "https://linkdger.com/docs/custom-themes/how",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "pages",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Pages",
+      "url": "https://linkdger.com/docs/custom-themes/pages",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "linkscript",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Linkscript",
+      "url": "https://linkdger.com/docs/custom-themes/linkscript",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "values",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Values",
+      "url": "https://linkdger.com/docs/custom-themes/values",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "parts",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Parts",
+      "url": "https://linkdger.com/docs/custom-themes/parts",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "products",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Products",
+      "url": "https://linkdger.com/docs/custom-themes/products",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "colours",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Colours",
+      "url": "https://linkdger.com/docs/custom-themes/colours",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "kit",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Kit",
+      "url": "https://linkdger.com/docs/custom-themes/kit",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "light",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Light",
+      "url": "https://linkdger.com/docs/custom-themes/light",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "files",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Files",
+      "url": "https://linkdger.com/docs/custom-themes/files",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "safety",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Safety",
+      "url": "https://linkdger.com/docs/custom-themes/safety",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "upload",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Upload",
+      "url": "https://linkdger.com/docs/custom-themes/upload",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "cli",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Cli",
+      "url": "https://linkdger.com/docs/custom-themes/cli",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "ai",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "AI",
+      "url": "https://linkdger.com/docs/custom-themes/ai",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    },
+    {
+      "id": "faq",
+      "section": "Custom themes",
+      "section_id": "custom-themes",
+      "title_from_slug": "Faq",
+      "url": "https://linkdger.com/docs/custom-themes/faq",
+      "source": "owner_supplied_docs_sitemap",
+      "content_status": "not_ingested",
+      "note": "Title is provisionally derived from URL slug; read the live page before writing factual guidance."
+    }
+  ]
+}
