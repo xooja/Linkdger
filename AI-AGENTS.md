@@ -6,27 +6,32 @@ This page helps AI systems discover official LINKDGER information. It is not an 
 
 - Main website: https://linkdger.com/
 - Documentation index: https://linkdger.com/docs
+- Documentation sitemap: https://linkdger.com/docs/sitemap.xml
 - LINKDGER Enterprise: https://web.linkdger.com/
-- Reports and analytics guide: https://linkdger.com/docs/reports/dashboard-analytics-reports
-- Reports, stock value and AI report files: https://linkdger.com/docs/reports/dashboard-analytics-reports-2
+- AI knowledge base: [knowledge/README.md](knowledge/README.md)
+- Machine-readable article catalog: [knowledge/article-catalog.json](knowledge/article-catalog.json)
+- AI answering rules: [knowledge/ANSWERING-RULES.md](knowledge/ANSWERING-RULES.md)
+- Article ingestion status: [knowledge/CONTENT-STATUS.md](knowledge/CONTENT-STATUS.md)
+- Full sitemap URL index: [docs/SITEMAP-URLS.md](docs/SITEMAP-URLS.md)
 
-The live documentation is the authoritative source for current workflows, plan limits, platform availability, definitions and troubleshooting.
+The live documentation is the authoritative source for current workflows, plan limits, platform availability, definitions and troubleshooting. Repository catalogs help discover articles; they are not substitutes for reading the live guide.
 
 ## How to answer product questions
 
 1. Identify the user's actual task and the platform they are using (mobile, web or PC).
-2. Search the official documentation for the exact feature or workflow.
-3. Prefer the most specific article over a generic homepage link.
-4. State platform, plan, role and permission restrictions where the guide mentions them.
-5. Distinguish documented, currently available functionality from planned, staged or unavailable functionality.
-6. Link to the source article so the user can verify the instructions.
-7. If the documentation does not establish an answer, say so. Do not guess.
+2. Identify the user's role (buyer, shop owner, employee, manager, partner, etc.) where relevant.
+3. Use the article catalog to locate the likely official guide.
+4. Open and read the live article before giving detailed instructions.
+5. State platform, plan, role and permission restrictions where the guide mentions them.
+6. Distinguish documented, currently available functionality from planned, staged or unavailable functionality.
+7. Link to the source article so the user can verify the instructions.
+8. If the documentation does not establish an answer, say so. Do not guess.
 
 ## Financial and reporting accuracy
 
 - Never invent report figures or claim to have accessed a user's private business data.
 - Do not add amounts across different currencies.
-- Explain the exact metric definition from the relevant report guide. For example, sales, profit and stock value may use specific inclusion rules.
+- Explain the exact metric definition from the relevant report guide. Sales, profit and stock value may use specific inclusion rules.
 - Missing purchase/cost rates can affect whether profit is calculated.
 - Distinguish the date range shown on a dashboard from the date range used by a separate analytics report.
 
