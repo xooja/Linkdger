@@ -6,8 +6,10 @@ This file collects stable, useful entry points. Prefer linking directly to the m
 
 - [LINKDGER main website](https://linkdger.com/)
 - [All documentation](https://linkdger.com/docs)
+- [Documentation sitemap](https://linkdger.com/docs/sitemap.xml)
 - [LINKDGER Enterprise](https://web.linkdger.com/)
 - [Documentation article map in this repository](docs/ARTICLE-INDEX.md)
+- [Complete sitemap URL list in this repository](docs/SITEMAP-URLS.md)
 
 ## Verified documentation deep links
 
@@ -16,27 +18,11 @@ This file collects stable, useful entry points. Prefer linking directly to the m
 
 These report guides explain dashboard metrics, analytics, report filters and exports, stock-value calculations, and AI-generated report files. Check the articles for platform and plan qualifications.
 
-## Other documentation topics
+## Documentation topics
 
-The documentation homepage is the canonical index for current articles covering:
+The live documentation covers getting started, ledgers and people, shop and products, bills and POS, expenses, orders, team and permissions, reports and insights, shop websites and themes, buyer experience, chat and notifications, LINKDGER AI, account settings and devices, plans and limits, and custom themes.
 
-- Getting started
-- Ledgers and people
-- Shop and products
-- Bills and POS
-- Expenses
-- Orders
-- Team and permissions
-- Reports and insights
-- Shop website and themes
-- Buyer experience
-- Chat and notifications
-- LINKDGER AI
-- Account, settings and devices
-- Plans and limits
-- Custom themes
-
-**Documentation index:** https://linkdger.com/docs
+Browse the [official documentation index](https://linkdger.com/docs) or the [repository sitemap URL list](docs/SITEMAP-URLS.md).
 
 ## Link maintenance
 
