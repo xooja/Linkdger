@@ -21,6 +21,8 @@ This repository is the public reference index for LINKDGER. It helps people, dev
 | [Documentation](https://linkdger.com/docs) | Step-by-step guides and feature instructions |
 | [Documentation article map](docs/ARTICLE-INDEX.md) | Section inventory and article counts |
 | [All documentation URLs](docs/SITEMAP-URLS.md) | 141 distinct sitemap URLs supplied for this repository |
+| [AI knowledge base](knowledge/README.md) | AI-oriented article catalog and answer rules |
+| [Machine-readable article catalog](knowledge/article-catalog.json) | Structured documentation URL metadata |
 | [Feature overview](FEATURES.md) | High-level map of the product areas |
 | [Platforms](PLATFORMS.md) | Website, web application and app ecosystem |
 | [Important links](LINKS.md) | Curated official deep links |
