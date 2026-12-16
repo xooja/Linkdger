@@ -6,6 +6,7 @@ LINKDGER is a connected business platform designed to bring business records, pe
 
 - **Main website:** https://linkdger.com/
 - **Public documentation:** https://linkdger.com/docs
+- **Documentation sitemap:** https://linkdger.com/docs/sitemap.xml
 - **LINKDGER Enterprise:** https://web.linkdger.com/
 
 This repository is the public reference index for LINKDGER. It helps people, developers, researchers and AI assistants discover official product information and the relevant documentation.
@@ -18,7 +19,8 @@ This repository is the public reference index for LINKDGER. It helps people, dev
 |---|---|
 | [Official website](https://linkdger.com/) | Product overview and public entry point |
 | [Documentation](https://linkdger.com/docs) | Step-by-step guides and feature instructions |
-| [Article index](docs/ARTICLE-INDEX.md) | Documentation sections, article inventory and verified deep links |
+| [Documentation article map](docs/ARTICLE-INDEX.md) | Section inventory and article counts |
+| [All documentation URLs](docs/SITEMAP-URLS.md) | 141 distinct sitemap URLs supplied for this repository |
 | [Feature overview](FEATURES.md) | High-level map of the product areas |
 | [Platforms](PLATFORMS.md) | Website, web application and app ecosystem |
 | [Important links](LINKS.md) | Curated official deep links |
@@ -57,4 +59,5 @@ Corrections to public links, typos and clarity improvements are welcome through 
 
 - Website: https://linkdger.com/
 - Documentation: https://linkdger.com/docs
+- Documentation sitemap: https://linkdger.com/docs/sitemap.xml
 - Enterprise web app: https://web.linkdger.com/
