@@ -8,6 +8,12 @@
 - The sitemap provides URL discovery, not the text of the articles.
 - Article body text has not yet been ingested into this knowledge base.
 
+## Ingestion progress
+
+- Reviewed and ingested: 1 of 140 documentation articles.
+- Remaining: 139 articles, plus validation of cross-links and version-sensitive details.
+- First completed article: [Install LINKDGER and open it the first time](./articles/getting-started-install-first-open.md).
+
 ## What is ready
 
 - Section mapping for all catalogued URLs.
