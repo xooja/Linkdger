@@ -2,7 +2,11 @@
 
 **Canonical documentation:** https://linkdger.com/docs
 
-The official documentation site is the source of truth for complete instructions. Use this page as a navigation aid; it intentionally links to the live guides rather than copying all article content into this repository.
+The official documentation site is the source of truth for complete instructions. Use this repository as a navigation aid; it links to live guides rather than duplicating all article content.
+
+## Article map
+
+See [ARTICLE-INDEX.md](ARTICLE-INDEX.md) for the section-by-section documentation inventory, known article counts and verified direct links. Counts for the separate Custom themes section are kept distinct until their relationship to the main article inventory is confirmed.
 
 ## Main sections
 
@@ -22,7 +26,7 @@ The official documentation site is the source of truth for complete instructions
 14. Plans and limits
 15. Custom themes
 
-Open [the official documentation index](https://linkdger.com/docs) to browse articles within each section.
+Open [the official documentation index](https://linkdger.com/docs) to browse current articles within each section.
 
 ## Verified deep links
 
@@ -31,4 +35,4 @@ Open [the official documentation index](https://linkdger.com/docs) to browse art
 
 ## Accuracy
 
-Individual guides may describe different platform availability, role permissions and plan limits. Read the article relevant to the user's task before providing step-by-step instructions.
+Individual guides may describe different platform availability, role permissions and plan limits. Read the article relevant to the user's task before providing step-by-step instructions. Never guess article URLs.
