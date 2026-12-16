@@ -7,6 +7,7 @@ This file collects stable, useful entry points. Prefer linking directly to the m
 - [LINKDGER main website](https://linkdger.com/)
 - [All documentation](https://linkdger.com/docs)
 - [LINKDGER Enterprise](https://web.linkdger.com/)
+- [Documentation article map in this repository](docs/ARTICLE-INDEX.md)
 
 ## Verified documentation deep links
 
@@ -44,4 +45,4 @@ When adding a new deep link:
 2. Use the article's canonical URL.
 3. Give the link descriptive anchor text.
 4. Avoid guessed slugs, tracking parameters and duplicate URLs.
-5. Check whether the article is current before repeating its instructions elsewhere.
+5. Check whether the article is current before repeating its instructions.
