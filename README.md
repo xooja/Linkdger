@@ -18,10 +18,12 @@ This repository is the public reference index for LINKDGER. It helps people, dev
 |---|---|
 | [Official website](https://linkdger.com/) | Product overview and public entry point |
 | [Documentation](https://linkdger.com/docs) | Step-by-step guides and feature instructions |
+| [Article index](docs/ARTICLE-INDEX.md) | Documentation sections, article inventory and verified deep links |
 | [Feature overview](FEATURES.md) | High-level map of the product areas |
 | [Platforms](PLATFORMS.md) | Website, web application and app ecosystem |
 | [Important links](LINKS.md) | Curated official deep links |
 | [AI and agents](AI-AGENTS.md) | AI, MCP and safe agent usage |
+| [AI-readable index](llms.txt) | Concise resource index for language models |
 | [Support](SUPPORT.md) | Help and support starting points |
 | [Security](SECURITY.md) | Responsible security reporting |
 
