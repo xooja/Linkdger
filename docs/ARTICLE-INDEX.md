@@ -1,12 +1,13 @@
 # LINKDGER documentation article map
 
-**Canonical source:** https://linkdger.com/docs
+**Canonical documentation:** https://linkdger.com/docs  
+**Sitemap source:** https://linkdger.com/docs/sitemap.xml
 
-This index records the documentation structure and the article counts supplied during the LINKDGER documentation review. It is a navigation aid, not a replacement for the live documentation.
+The sitemap URL list was supplied by the LINKDGER owner and transcribed into this repository. See [SITEMAP-URLS.md](SITEMAP-URLS.md) for all 141 distinct URLs visible in that supplied XML.
 
-## Section map
+## Verified inventory
 
-| Section | Topic | Features covered | Articles |
+| Section | Topic | Features covered | Article URLs |
 |---|---|---:|---:|
 | A | Getting started | 48 | 10 |
 | B | Ledgers and people | 99 | 23 |
@@ -22,28 +23,20 @@ This index records the documentation structure and the article counts supplied d
 | L | LINKDGER AI | 28 | 7 |
 | M | Account, settings and devices | 54 | 14 |
 | N | Plans and limits | 6 | 1 |
+| O | Custom themes | — | 17 |
+| **Total** | **15 documentation sections** | **529 listed feature entries** | **140 article URLs** |
 
-The A–N table above contains 14 sections, 529 feature entries and 123 articles.
+The sitemap also includes one additional [Features overview page](https://linkdger.com/docs/features), bringing the visible URL count to **141**.
 
-## Custom themes
+## Important URL detail
 
-The documentation homepage was also observed listing **Custom themes** as a separate section with 17 articles. Its relationship to the 123-article A–N table needs reconciliation before publishing a combined grand total. For that reason, this index does not add the 17 to the 123 as a confirmed total.
+Several articles have URL variants ending in `-2`, `-3`, `-4` or `-5`. Every distinct URL visible in the supplied sitemap has been preserved. Do not merge or delete these variants just because their base slugs look similar; first compare page content, redirects and canonical tags.
 
-## Verified direct article links
-
-The following article URLs have been individually verified in the documentation review:
+## Verified report guides
 
 - [Dashboard and shop analytics](https://linkdger.com/docs/reports/dashboard-analytics-reports)
 - [Reports, stock value and AI report files](https://linkdger.com/docs/reports/dashboard-analytics-reports-2)
 
-## Section navigation
+## Source of truth
 
-For all other articles, use the [official documentation homepage](https://linkdger.com/docs). This repository intentionally avoids guessing article slugs. As each canonical article URL is verified, add it under the relevant section with its exact title.
-
-## Maintenance rules
-
-- Preserve the exact canonical URL from the live documentation.
-- Do not invent or derive URL slugs from article titles.
-- Record platform and plan restrictions only after checking the article.
-- If an article is renamed or moved, update its link here.
-- Keep the live documentation as the source of truth.
+The live documentation remains authoritative for article content, current feature behavior, platform availability, roles, permissions and plan limits. This GitHub index is a discovery aid and should be refreshed when the sitemap changes.
